@@ -1303,10 +1303,16 @@ components:
       required:
         - companyName
       properties:
+        companyKey:
+          allOf:
+            - $ref: "#/components/schemas/CommonString"
+            - readOnly: true
+            - description: the immutable, unique key of the company. It never changes, even if the companyName is changed.
+            - example: example_ltd_ABCDE-12345
         companyName:
           allOf:
             - $ref: "#/components/schemas/CommonString"
-            - description: the name of the company
+            - description: the display name of the company. It can be changed and does not need to be unique.
             - example: Example Ltd.
         addition:
           allOf:
@@ -1496,11 +1502,17 @@ components:
             - readOnly: true
             - description: the unique cirQit ID of the installation. This ID is created by cirQit.
             - example: ABCDE-12345
+        companyKey:
+          allOf:
+            - $ref: "#/components/schemas/CommonString"
+            - readOnly: true
+            - description: the immutable key of the company who created the installation
+            - example: huber_ag_ABCDE-12345
         companyName:
           allOf:
             - $ref: "#/components/schemas/CommonString"
             - readOnly: true
-            - description: the name of the company who created the installation
+            - description: the display name of the company who created the installation
             - example: Huber AG
         parentId:
           allOf:
