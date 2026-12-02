@@ -15,16 +15,16 @@ info:
      - upload the attachments and schematics to the installation
 
     To get started, use the <a href="https://the-cirqit-editor.github.io/cirqit-openAPI/example/api-usage"  target="_blank">Example implementation</a> of the cirQit OpenAPI. It shows the basic operations in a plain JS / HTML implementation.
-    
+
     Find more examples on the <a href="https://github.com/the-cirqit-editor/cirqit-openAPI" target="_blank">cirQit OpenAPI github repository</a>.
 
 
     ### Required HTTP Headers
-    **authorization** =  Bearer eyJraWQiOiJiRUt5a...  
-    __user-agent__ = Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36  
+    **authorization** =  Bearer eyJraWQiOiJiRUt5a...
+    __user-agent__ = Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
     (or some other user-agent, depending on your client application)
-    
-    
+
+
     ### NOTE
     The OpenAPI does not yet properly support CORS to upload the Attachments. But as it is a API, it is not intended to be called from a browser directly.
     If you work with the Browser, disable CORS. See <a href="https://medium.com/@beligh.hamdi/run-chrome-browser-without-cors-872747142c61"  target="_blank">this article</a> for more information.
@@ -1113,7 +1113,7 @@ paths:
         <p/>
         To delete the document, use the HTTP-DELETE method</p>
         <p/>
-        
+
         Note that the fileName is the key to access the document. It can not be changed after the upload. So if you want to update the document, you need to overwrite it with the same fileName or delete it and upload a new document with a new fileName.<p/>
         Find a example fetch to upload the file in the examples of the project.<br/>
         To do a upload with curl, use the following command line example:<br/>
@@ -1602,10 +1602,8 @@ components:
         path:
           allOf:
             - $ref: "#/components/schemas/CommonString"
-            #- description: slash delimited path of the directory where the document is stored.
-            #- example: folder/subfolder1/subfolder2
-            - description: the directory where the document is stored. Currently, only one level is supported.
-            - example: folderName
+            - description: slash delimited path of the directory where the document is stored
+            - example: folder/subfolder1/subfolder2
         versions:
           type: array
           minItems: 0
