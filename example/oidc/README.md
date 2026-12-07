@@ -1,22 +1,7 @@
 # OIDC authentication flow
 
 ``` mermaid
----
-config:
-  theme: base
-  themeVariables:
-    primaryColor: '#ffffff'
-    primaryTextColor: '#111827'
-    primaryBorderColor: '#374151'
-    lineColor: '#374151'
-    secondaryColor: '#f3f4f6'
-    tertiaryColor: '#ffffff'
-    actorBkg: '#ffffff'
-    actorTextColor: '#111827'
-    actorBorder: '#374151'
-    signalColor: '#111827'
-    signalTextColor: '#111827'
----
+
 sequenceDiagram
     participant B as Browser
 
@@ -24,7 +9,7 @@ sequenceDiagram
         participant A as Deine App
     end 
 
-    box rgb(254, 195, 103)  AWS Cognito 
+    box rgb(254, 195, 103)  AWS Cognito
         participant CUI as CognitoHostedUI
         participant AC as AppClient
         participant UP as UserPool

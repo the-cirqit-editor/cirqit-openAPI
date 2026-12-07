@@ -4,7 +4,6 @@ Dieser Flow zeigt die direkte Authentifizierung mit Benutzername und Passwort un
 
 ## Username-Password Authentication Flow
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": true}} }%%
 
 sequenceDiagram
     actor User
