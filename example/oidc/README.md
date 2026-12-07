@@ -3,7 +3,20 @@
 ``` mermaid
 ---
 config:
-  theme: light
+  theme: base
+  themeVariables:
+    background: '#ffffff'
+    primaryColor: '#ffffff'
+    primaryTextColor: '#111827'
+    primaryBorderColor: '#374151'
+    lineColor: '#374151'
+    secondaryColor: '#f3f4f6'
+    tertiaryColor: '#ffffff'
+    actorBkg: '#ffffff'
+    actorTextColor: '#111827'
+    actorBorder: '#374151'
+    signalColor: '#111827'
+    signalTextColor: '#111827'
 ---
 sequenceDiagram
     participant B as Browser
