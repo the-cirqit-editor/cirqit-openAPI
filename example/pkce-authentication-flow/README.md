@@ -9,7 +9,7 @@ sequenceDiagram
     participant User
     participant Client
     participant cirQit_APP
-    box AWS Cognito
+    box rgb(254, 195, 103)  AWS Cognito
         participant CognitoHostedUI
         participant AppClient
         participant UserPool

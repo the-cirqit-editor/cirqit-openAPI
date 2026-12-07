@@ -3,11 +3,12 @@
 ``` mermaid
 sequenceDiagram
     participant B as Browser
-    box rgb(15, 77, 146)  cirQit Komponenten
+
+    box rgb(200,214,250)  cirQit Komponenten
         participant A as Deine App
     end 
 
-    box rgb(184, 115, 51)  AWS Cognito 
+    box rgb(254, 195, 103)  AWS Cognito 
         participant CUI as CognitoHostedUI
         participant AC as AppClient
         participant UP as UserPool
@@ -70,4 +71,3 @@ sequenceDiagram
         Note over B: User ist eingeloggt
         B->>B: sessionStorage.removeItem('oidc_state')
 ```
-
