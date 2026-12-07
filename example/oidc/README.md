@@ -1,6 +1,10 @@
 # OIDC authentication flow
 
 ``` mermaid
+---
+config:
+  theme: default
+---
 sequenceDiagram
     participant B as Browser
 
