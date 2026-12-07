@@ -5,7 +5,6 @@
 config:
   theme: base
   themeVariables:
-    background: '#f3f4f6'
     primaryColor: '#ffffff'
     primaryTextColor: '#111827'
     primaryBorderColor: '#374151'
