@@ -8,11 +8,11 @@ The client secret is provided in https://app.cirqit.cloud/#/account
 sequenceDiagram
     participant Client
 
-    box rgb(15, 77, 146)  cirQit Komponenten
+    box rgb(200, 214, 250)  cirQit Komponenten
         participant API as cirQit AP I (Resource Server)
     end
 
-    box rgb(184, 115, 51)  AWS Cognito
+    box rgb(254, 195, 103)  AWS Cognito
     participant AppClient
         participant UserPool
         participant ScopeConfig as Resource Server Config

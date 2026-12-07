@@ -6,12 +6,12 @@ Dieses Diagramm zeigt die verschiedenen Authentifizierungsflows, die alle mit AW
 sequenceDiagram
     %% Teilnehmer definieren
     actor User
-    box rgb(15, 77, 146)  cirQit Komponenten
+    box rgb(200, 214, 250)  cirQit Komponenten
         participant WebApp as cirQit WebApplication
         participant API as cirQit Backend
     end
     
-    box rgb(184, 115, 51)  AWS Cognito 
+    box rgb(254, 195, 103)  AWS Cognito 
         participant HostedUI as Cognito Hosted UI
         participant AppClient as App Client
         participant PKCE_AppClient as PKCE App Client

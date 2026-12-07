@@ -9,12 +9,12 @@ Dieser Flow zeigt die direkte Authentifizierung mit Benutzername und Passwort un
 sequenceDiagram
     actor User
 
-    box rgb(15, 77, 146)  cirQit Komponenten
+    box rgb(200, 214, 250)  cirQit Komponenten
         participant Client as Client/App (mit AWS Amplify)
         participant API as cirQit-Backend API
     end
 
-    box rgb(184, 115, 51)  AWS Cognito
+    box rgb(254, 195, 103)  AWS Cognito
         participant AppClient as App Client <br/>   (mit AWS Amplify)
         participant UserPool
         participant AuthFlow as SRP Auth Flow
