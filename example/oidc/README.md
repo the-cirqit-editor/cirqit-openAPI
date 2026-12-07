@@ -3,7 +3,7 @@
 ``` mermaid
 ---
 config:
-  theme: default
+  theme: light
 ---
 sequenceDiagram
     participant B as Browser
