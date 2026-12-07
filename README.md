@@ -1,4 +1,4 @@
-![cirQit](https://cirqit.cloud/wp-content/uploads/2021/01/cirQit_kp_200x80.png)
+![cirQit](https://cirqit.cloud/wp-content/uploads/2025/11/cirQit_kp_Landscape.png)
 
 # cirQit OpenAPI
 
@@ -63,5 +63,3 @@ You will need to contact us to allow your domain to be used in an iFrame.
 For the example page, we have allowed the domain `https://the-cirqit-editor.github.io` in the cirQit backend. If you try without registering your URL, you will get a "https://app.cirqit.cloud refused to connect."  
 :link: [iFrame example source](./example/i-frame/index.html)   
 :link: [iFrame example live](https://the-cirqit-editor.github.io/cirqit-openAPI/example/i-frame/index.html)
-
-
